@@ -1,15 +1,28 @@
+# Olá, eu sou a Érica Ribeiro de Souza Almeida 👋
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=EricaAlmeid&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=EricaAlmeid&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=EricaAlmeid&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+📊 **Analista de Dados Júnior** em São Paulo, formada em Análise e Desenvolvimento de Sistemas e cursando Administração.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=EricaAlmeid&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+Tenho experiência com análise de dados e People Analytics (Santander Brasil) e com indicadores de e-commerce e marketplaces. Trabalho com **SQL, Python, Power BI (modelagem e DAX), Excel avançado, SAS e Power Query**.
 
----
-[![](https://visitcount.itsvg.in/api?id=EricaAlmeid&icon=0&color=0)](https://visitcount.itsvg.in)
+## 🚀 Projetos em destaque
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+| Projeto | O que fiz | Resultado |
+|---|---|---|
+| [E-commerce brasileiro (Olist)](https://github.com/EricaAlmeid/olist-ecommerce-analise) | Análise de quase 100 mil pedidos de marketplace | Atraso na entrega derruba a nota de 4,3 para 2,6 |
+| [Fraude em cartão de crédito](https://github.com/EricaAlmeid/fraude-cartao-credito) | Detecção de fraude em 284 mil transações | 75 de 98 fraudes detectadas, só 4 falsos alarmes |
+| [Churn de telecom](https://github.com/EricaAlmeid/churn-telecom) | Por que clientes cancelam | Contrato mensal cancela 15x mais que o de 2 anos |
+| [House Prices](https://github.com/EricaAlmeid/house-prices-previsao) | Previsão de preço de casas | Gradient Boosting com RMSE de 0,134 em log |
+| [Titanic](https://github.com/EricaAlmeid/titanic-sobreviventes) | Previsão de sobreviventes | 83,6% de acurácia |
+| [Diabetes](https://github.com/EricaAlmeid/diabetes-previsao) | Previsão a partir de exames | 77,2% de acurácia |
+
+Todos os notebooks também estão públicos no meu [Kaggle](https://www.kaggle.com/ericaalmeida).
+
+## 🛠️ Ferramentas
+
+SQL · Python (pandas, scikit-learn) · Power BI · DAX · Excel · SAS · MySQL · Power Query · Git/GitHub
+
+## 📫 Contato
+
+- LinkedIn: [linkedin.com/in/erica-ribeiro-almeida](https://www.linkedin.com/in/erica-ribeiro-almeida)
+- Kaggle: [kaggle.com/ericaalmeida](https://www.kaggle.com/ericaalmeida)
+- E-mail: ericaalmeida9247@gmail.com
