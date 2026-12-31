@@ -8,6 +8,8 @@ Tenho experiência com análise de dados e People Analytics (Santander Brasil) e
 
 | Projeto | O que fiz | Resultado |
 |---|---|---|
+| [Churn bancário](https://github.com/EricaAlmeid/churn-bancario) | Por que clientes fecham a conta, em 10 mil clientes | Quem tem 2 produtos encerra só 7,6%, contra 27,7% de quem tem 1 |
+| [Banco de dados bancário](https://github.com/EricaAlmeid/banco-dados-bancario) | Modelagem relacional com 6 tabelas, 1.000 clientes e 11.526 transações simuladas | 10 consultas SQL de análise respondendo perguntas de negócio |
 | [E-commerce brasileiro (Olist)](https://github.com/EricaAlmeid/olist-ecommerce-analise) | Análise de quase 100 mil pedidos de marketplace | Atraso na entrega derruba a nota de 4,3 para 2,6 |
 | [Fraude em cartão de crédito](https://github.com/EricaAlmeid/fraude-cartao-credito) | Detecção de fraude em 284 mil transações | 75 de 98 fraudes detectadas, só 4 falsos alarmes |
 | [Churn de telecom](https://github.com/EricaAlmeid/churn-telecom) | Por que clientes cancelam | Contrato mensal cancela 15x mais que o de 2 anos |
@@ -15,7 +17,7 @@ Tenho experiência com análise de dados e People Analytics (Santander Brasil) e
 | [Titanic](https://github.com/EricaAlmeid/titanic-sobreviventes) | Previsão de sobreviventes | 83,6% de acurácia |
 | [Diabetes](https://github.com/EricaAlmeid/diabetes-previsao) | Previsão a partir de exames | 77,2% de acurácia |
 
-Todos os notebooks também estão públicos no meu [Kaggle](https://www.kaggle.com/ericaalmeida).
+Os notebooks de análise também estão públicos no meu [Kaggle](https://www.kaggle.com/ericaalmeida).
 
 ## 🛠️ Ferramentas
 
